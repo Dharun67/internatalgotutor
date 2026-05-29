@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admissions | Best Engineering College</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f0f0f0;
+    }
+
+    .admission-wrapper {
+      max-width: 750px;
+      margin: 30px auto 40px;
+      background: #fff;
+      border-radius: 30px;
+      padding: 45px 50px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      border: 1px solid #e8e8e8;
+    }
+
+    .form-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .form-title h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: #1a1a1a;
+      margin-bottom: 6px;
+    }
+
+    .form-title p {
+      font-size: 13px;
+      color: #888;
+      font-weight: 300;
+    }
+
+    .form-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .form-control,
+    .form-select {
+      border-radius: 25px;
+      border: 1.5px solid #e0e0e0;
+      padding: 10px 18px;
+      font-size: 13.5px;
+      font-family: 'Poppins', sans-serif;
+      background: #fafafa;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: #c9a84c;
+      box-shadow: 0 0 0 3px rgba(201,168,76,0.12);
+      background: #fff;
+    }
+
+    .section-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1a1a1a;
+      border-bottom: 2px solid #c9a84c;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      margin-top: 10px;
+    }
+
+    .btn-submit {
+      background: #c9a84c;
+      color: #fff;
+      border: none;
+      border-radius: 35px;
+      padding: 12px 40px;
+      font-size: 15px;
+      font-weight: 700;
+      font-family: 'Poppins', sans-serif;
+      width: 100%;
+      margin-top: 10px;
+      transition: background 0.2s;
+    }
+
+    .btn-submit:hover {
+      background: #a8882e;
+    }
+
+    .required {
+      color: #c0392b;
+      margin-left: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP STRIP -->
+  <div class="top-strip">
+    <span>Phone : +91 98765 43210</span>
+    <span>Email : info@bec.edu.in</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="download__1_-removebg-preview.png" alt="BEC Logo" class="nav-logo" />
+      <div class="nav-title">
+        <h1>Best Engineering College</h1>
+        <p>Autonomous | Affiliated to Anna University</p>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="#">Departments</a>
+      <a href="admission.html" class="active">Admissions</a>
+      <a href="#">Academics</a>
+      <a href="#">Portal</a>
+      <a href="#" class="nav-btn">Contact Us</a>
+      <a href="login.html" class="nav-btn" style="background:#1a1a1a;">Login</a>
+    </div>
+  </nav>
+
+  <!-- ADMISSION FORM -->
+  <div class="admission-wrapper">
+
+    <div class="form-title">
+      <h2>Admission Application Form</h2>
+      <p>Fill in the details below to apply for admission at Best Engineering College 2025-26</p>
+    </div>
+
+    <form action="#" method="post">
+
+      <!-- PERSONAL DETAILS -->
+      <p class="section-heading">Personal Details</p>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">First Name <span class="required">*</span></label>
+          <input type="text" class="form-control" name="first_name" placeholder="Enter first name" required />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Last Name <span class="required">*</span></label>
+          <input type="text" class="form-control" name="last_name" placeholder="Enter last name" required />
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">Date of Birth <span class="required">*</span></label>
+          <input type="date" class="form-control" name="dob" required />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Gender <span class="required">*</span></label>
+          <select class="form-select" name="gender" required>
+            <option value="">Select gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">Religion</label>
+          <input type="text" class="form-control" name="religion" placeholder="Enter religion" />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Community <span class="required">*</span></label>
+          <select class="form-select" name="community" required>
+            <option value="">Select community</option>
+            <option value="oc">OC</option>
+            <option value="bc">BC</option>
+            <option value="mbc">MBC</option>
+            <option value="sc">SC</option>
+            <option value="st">ST</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Address <span class="required">*</span></label>
+        <textarea class="form-control" name="address" rows="3" placeholder="Enter your full address" style="border-radius:18px;" required></textarea>
+      </div>
+
+      <!-- CONTACT DETAILS -->
+      <p class="section-heading">Contact Details</p>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">Mobile Number <span class="required">*</span></label>
+          <input type="tel" class="form-control" name="mobile" placeholder="Enter mobile number" required />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Email Address <span class="required">*</span></label>
+          <input type="email" class="form-control" name="email" placeholder="Enter email address" required />
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">Parent / Guardian Name <span class="required">*</span></label>
+          <input type="text" class="form-control" name="parent_name" placeholder="Enter parent name" required />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Parent Mobile Number <span class="required">*</span></label>
+          <input type="tel" class="form-control" name="parent_mobile" placeholder="Enter parent mobile" required />
+        </div>
+      </div>
+
+      <!-- ACADEMIC DETAILS -->
+      <p class="section-heading">Academic Details</p>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">10th School Name <span class="required">*</span></label>
+          <input type="text" class="form-control" name="school_name" placeholder="Enter school name" required />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">10th Percentage <span class="required">*</span></label>
+          <input type="text" class="form-control" name="tenth_percent" placeholder="e.g. 85%" required />
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">12th School / College Name <span class="required">*</span></label>
+          <input type="text" class="form-control" name="college_name" placeholder="Enter college name" required />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">12th Percentage <span class="required">*</span></label>
+          <input type="text" class="form-control" name="twelfth_percent" placeholder="e.g. 88%" required />
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">Year of Passing (12th) <span class="required">*</span></label>
+          <select class="form-select" name="year_passing" required>
+            <option value="">Select year</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">TNEA Application Number</label>
+          <input type="text" class="form-control" name="tnea_no" placeholder="Enter TNEA number" />
+        </div>
+      </div>
+
+      <!-- COURSE SELECTION -->
+      <p class="section-heading">Course Selection</p>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3 mb-md-0">
+          <label class="form-label">Preferred Department <span class="required">*</span></label>
+          <select class="form-select" name="department" required>
+            <option value="">Select department</option>
+            <option value="cse">B.E. Computer Science Engineering</option>
+            <option value="ece">B.E. Electronics &amp; Communication</option>
+            <option value="mech">B.E. Mechanical Engineering</option>
+            <option value="civil">B.E. Civil Engineering</option>
+            <option value="it">B.E. Information Technology</option>
+            <option value="bio">B.E. Biotechnology</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Type of Admission <span class="required">*</span></label>
+          <select class="form-select" name="admission_type" required>
+            <option value="">Select type</option>
+            <option value="tnea">TNEA Counselling</option>
+            <option value="management">Management Quota</option>
+            <option value="nri">NRI Quota</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- DECLARATION -->
+      <p class="section-heading">Declaration</p>
+
+      <div class="mb-4">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="declare" name="declaration" required />
+          <label class="form-check-label" for="declare" style="font-size:13px; color:#555;">
+            I hereby declare that all the information provided above is true and correct to the best of my knowledge. I understand that any false information may result in cancellation of my admission.
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-submit">Submit Application</button>
+
+    </form>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-main">
+      <div class="fcol">
+        <div class="footer-brand">
+          <img src="download__1_-removebg-preview.png" alt="Logo" class="footer-logo" />
+          <h3>Best Engineering College</h3>
+        </div>
+        <p>Quality technical education since 2016. NAAC Accredited with A Grade. Affiliated to Anna University, Chennai.</p>
+        <div class="socials">
+          <a href="#" class="social-fb" title="Facebook">f</a>
+          <a href="#" class="social-tw" title="Twitter">X</a>
+          <a href="#" class="social-ig" title="Instagram">&#9679;</a>
+          <a href="#" class="social-li" title="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Departments</a></li>
+          <li><a href="admission.html">Admissions</a></li>
+          <li><a href="#">Placements</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>Contact Us</h4>
+        <p>NH-48, Pennalur Village,<br>Sriperumbudur Taluk,<br>Kanchipuram - 602 117</p>
+        <p>Phone : +91 44 2716 3000</p>
+        <p>Email : admissions@bec.edu.in</p>
+        <p>Mon - Sat : 9:00 AM - 5:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Best Engineering College. All Rights Reserved.</p>
+      <p>
+        <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+        <a href="#">Terms of Use</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

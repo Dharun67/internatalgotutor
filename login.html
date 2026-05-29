@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | Best Engineering College</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="login.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- TOP STRIP -->
+  <div class="top-strip">
+    <span>Phone : +91 98765 43210</span>
+    <span>Email : info@bec.edu.in</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="download__1_-removebg-preview.png" alt="BEC Logo" class="nav-logo" />
+      <div class="nav-title">
+        <h1>Best Engineering College</h1>
+        <p>Autonomous | Affiliated to Anna University</p>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#">About</a>
+      <a href="#">Departments</a>
+      <a href="#">Admissions</a>
+      <a href="#">Academics</a>
+      <a href="#">Portal</a>
+      <a href="#" class="nav-btn">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- LOGIN WRAPPER -->
+  <div class="login-wrapper">
+    <div class="login-card">
+
+      <!-- LOGO -->
+      <div class="login-logo">
+        <img src="download__1_-removebg-preview.png" alt="BEC Logo" />
+        <h2>Best Engineering College</h2>
+        <p>Autonomous | Affiliated to Anna University</p>
+      </div>
+
+      <!-- TAB RADIO INPUTS -->
+      <input type="radio" name="authtab" id="tabSignin" checked />
+      <input type="radio" name="authtab" id="tabSignup" />
+
+      <!-- TAB LABELS -->
+      <div class="auth-tabs">
+        <label for="tabSignin" class="tab-btn">Sign In</label>
+        <label for="tabSignup" class="tab-btn">Sign Up</label>
+      </div>
+
+      <!-- SIGN IN FORM -->
+      <div class="form-panel" id="signinPanel">
+        <form action="#" method="post">
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="signin_email" placeholder="Enter your email" />
+          </div>
+
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" name="signin_password" placeholder="Enter your password" />
+          </div>
+
+          <div class="form-row">
+            <label class="check-label">
+              <input type="checkbox" name="remember" />
+              Remember me
+            </label>
+            <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="submit-btn">Sign In</button>
+
+          <p class="switch-text">Don't have an account?
+            <label for="tabSignup" class="switch-link">Sign Up</label>
+          </p>
+
+        </form>
+      </div>
+
+      <!-- SIGN UP FORM -->
+      <div class="form-panel" id="signupPanel">
+        <form action="#" method="post">
+
+          <div class="form-row-two">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" name="first_name" placeholder="First name" />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" name="last_name" placeholder="Last name" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="signup_email" placeholder="Enter your email" />
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Enter your phone number" />
+          </div>
+
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" name="signup_password" placeholder="Create a password" />
+          </div>
+
+          <div class="form-group">
+            <label>Confirm Password</label>
+            <input type="password" name="confirm_password" placeholder="Confirm your password" />
+          </div>
+
+          <div class="form-group">
+            <label class="check-label">
+              <input type="checkbox" name="agree" />
+              I agree to the <a href="#">Terms &amp; Conditions</a>
+            </label>
+          </div>
+
+          <button type="submit" class="submit-btn">Create Account</button>
+
+          <p class="switch-text">Already have an account?
+            <label for="tabSignin" class="switch-link">Sign In</label>
+          </p>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="login-footer">
+    <p>&copy; 2025 Best Engineering College. All Rights Reserved.</p>
+    <p><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Use</a></p>
+  </div>
+
+</body>
+</html>
